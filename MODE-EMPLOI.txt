@@ -1,0 +1,33 @@
+﻿FACTURES ET DEVIS - MODE D'EMPLOI
+
+1. INSTALLER
+   Ouvrez le fichier "FacturesMaroc-Setup" et suivez les étapes. Windows 10 ou 11 (64 bits).
+   Si Windows affiche "Windows a protégé votre ordinateur" : Informations complémentaires > Exécuter quand même.
+   Ce message apparaît parce que le logiciel n'est pas signé.
+
+2. ACTIVER
+   Sans code, vous pouvez tout essayer, mais les PDF portent la mention "ESSAI".
+   - Cliquez sur "Activer le logiciel", puis sur "Copier", et envoyez ce numéro à votre vendeur.
+   - Collez le code reçu et cliquez sur "Activer". Pas besoin d'Internet.
+   Un code marche sur un seul PC. Si vous changez de PC ou réinstallez Windows, demandez un nouveau code.
+
+3. COMMENCER
+   - "Mon entreprise" : écrivez votre nom, adresse, ICE et IF.
+   - Si vous avez déjà fait des factures cette année, écrivez le dernier numéro dans "Numérotation".
+   - "Personnaliser" : couleurs, icône, logo et noms des documents.
+
+4. TRAVAILLER
+   Demande de devis > Devis > Bon de commande > Facture > Bon de livraison (sans prix).
+   Choisissez un document dans la liste : les boutons en bas font l'étape suivante.
+   Une facture validée ne se modifie plus. Pour corriger une erreur : "Faire un avoir".
+
+5. VOS DONNÉES
+   Tout est dans Documents\Factures Maroc. Le logiciel n'envoie rien sur Internet.
+   Copiez ce dossier sur une clé USB de temps en temps.
+   Pour changer de PC : fermez le logiciel, copiez ce dossier au même endroit sur le nouveau PC.
+   Désinstaller le logiciel ne supprime pas ce dossier.
+
+6. À SAVOIR
+   Le logiciel ne remplace pas un comptable. Vérifiez avec lui les mentions, la TVA et le droit de timbre.
+   Il n'envoie pas de factures électroniques à la DGI.
+   Licence : un code pour un PC. La revente et la distribution sont interdites (voir LICENCE.txt).

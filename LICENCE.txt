@@ -1,0 +1,31 @@
+﻿FACTURES ET DEVIS - LICENCE D'UTILISATION
+
+"Le vendeur" est la personne qui vous a vendu ce logiciel et remis votre code d'activation.
+
+1. UN CODE, UN PC
+   Le code d'activation vous donne le droit d'utiliser le logiciel sur un seul PC, sans limite de durée,
+   pour votre activité. Pour un autre PC, demandez un autre code au vendeur.
+
+2. VERSION D'ESSAI
+   Sans code, vous pouvez essayer le logiciel. Les PDF portent alors la mention "ESSAI".
+
+3. INTERDIT SANS ACCORD ÉCRIT DU VENDEUR
+   - Vendre, louer ou distribuer le logiciel ou un code d'activation.
+   - Contourner l'activation ou retirer la mention "ESSAI".
+   - Modifier le logiciel, sauf dans les cas permis par la loi ou par l'article 6.
+
+4. VOS DONNÉES
+   Vos factures, devis et clients vous appartiennent. Ils restent sur votre PC.
+   Pensez à en faire une copie régulièrement.
+
+5. RESPONSABILITÉ
+   Le logiciel vous aide à présenter vos documents ; il ne remplace pas un comptable. Vérifiez vos factures,
+   la TVA et les mentions obligatoires. Dans les limites permises par la loi, le vendeur ne répond pas
+   des pertes causées par l'utilisation du logiciel.
+
+6. BIBLIOTHÈQUES LIBRES
+   Le logiciel utilise des bibliothèques libres, chacune sous sa propre licence (LICENCES-TIERCES.txt).
+   Cette licence ne limite pas les droits qu'elles vous donnent.
+   fpdf2 est sous licence LGPL-3.0 (textes : LICENCES-TIERCES.txt et GPL-3.0.txt). Ses fichiers sont dans
+   le dossier _internal\fpdf. Vous pouvez les remplacer par une version modifiée, et étudier le logiciel
+   dans la mesure nécessaire pour corriger ces modifications. Source : https://github.com/py-pdf/fpdf2
