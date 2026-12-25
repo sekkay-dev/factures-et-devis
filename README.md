@@ -26,7 +26,7 @@ L'essai est gratuit et complet. Sans code, les PDF portent la mention « ESSAI �
 
 1. Installez le logiciel et essayez-le.
 2. Cliquez sur **Activer le logiciel**, puis sur **Copier**.
-3. Envoyez ce numéro sur Instagram : **[@blati.ma](https://www.instagram.com/blati.ma/)**
+3. Envoyez ce numéro sur Instagram : **[@echt_abdo](https://www.instagram.com/echt_abdo/)**
 4. Collez le code reçu et cliquez sur **Activer**.
 
 Le code est payant et marche sur un seul PC, sans limite de durée. Le prix est donné par message.
@@ -35,7 +35,7 @@ Le code est payant et marche sur un seul PC, sans limite de durée. Le prix est 
 
 ### بالدارجة
 
-جرّب البرنامج فابور. إلا عجبك، ورك على **Activer le logiciel**، ومن بعد **Copier**، وصيفط لينا النمرة فـ Instagram: **[@blati.ma](https://www.instagram.com/blati.ma/)**. غادي نصيفطو ليك الكود ديالك. الكود بالفلوس، وخدام غير فبيسي واحد.
+جرّب البرنامج فابور. إلا عجبك، ورك على **Activer le logiciel**، ومن بعد **Copier**، وصيفط لينا النمرة فـ Instagram: **[@echt_abdo](https://www.instagram.com/echt_abdo/)**. غادي نصيفطو ليك الكود ديالك. الكود بالفلوس، وخدام غير فبيسي واحد.
 
 ## Windows affiche un message bleu ?
 
